@@ -287,7 +287,7 @@ PAGES.push({type:"back"});
 const N = PAGES.length;
 const pad = n => String(n).padStart(2,"0");
 const zoom = '<span class="zoom"><svg viewBox="0 0 24 24" style="stroke:#222"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>';
-const runhead = s => `<div class="runhead"><span><b>${s.no}</b>${ARTIST} · ${s.work}</span><span class="r">KOALA ART LAB</span></div>`;
+const runhead = s => `<div class="runhead"><span><b>${s.no}</b>${ARTIST} · ${s.work}</span><span class="r">KOREA ART LAB</span></div>`;
 
 function pageHTML(p, idx){
   const folio = `<div class="folio">${pad(idx+1)}</div>`;
@@ -301,9 +301,9 @@ function pageHTML(p, idx){
         <div class="k1">주후식 작가</div>
         <div class="k2"># BTS 뷔가 앉고 싶어했던 닥스훈트의 작가</div>
       </div>
-      <div class="foot"><span>KOALA ART LAB</span><span>2026</span></div></div>`};
+      <div class="foot"><span>KOREA ART LAB</span><span>2026</span></div></div>`};
     case "toc": return {cls:"toc", html:`<div class="pg">
-      <div class="runhead"><span><b>00</b>목차</span><span class="r">KOALA ART LAB</span></div>
+      <div class="runhead"><span><b>00</b>목차</span><span class="r">KOREA ART LAB</span></div>
       <div class="ttl">목차</div><div class="rule"></div>
       <ol>${SECTIONS.map(s=>`<li data-go="${s.start}"><span class="n">${s.no}</span>
         <span class="t">${s.work}</span>
@@ -345,12 +345,12 @@ function pageHTML(p, idx){
       <ul class="grid2">${COLLECT.map(c=>`<li>${c}</li>`).join("")}</ul>
       <p class="etc">외 다수</p></div>${folio}`};
     case "stores": return {cls:"list-pg", html:`<div class="pg">
-      <div class="runhead"><span><b>—</b>공식 판매처</span><span class="r">KOALA ART LAB</span></div>
+      <div class="runhead"><span><b>—</b>공식 판매처</span><span class="r">KOREA ART LAB</span></div>
       <div class="ttl">공식 판매처</div><div class="rule"></div>
       <ul class="stores">${STORES.map(([k,n,a])=>`<li><figure data-lb="${k}" data-cap="${n}"><img src="${IMG[k]}" alt="${n}" loading="lazy"></figure><div><b>${n}</b><small>${a.replace("\n","<br>")}</small></div></li>`).join("")}</ul></div>${folio}`};
-    case "inside": return {cls:"inside", html:`<div class="pg"><span class="orn">KOALA ART LAB</span></div>`};
+    case "inside": return {cls:"inside", html:`<div class="pg"><span class="orn">KOREA ART LAB</span></div>`};
     case "back": return {cls:"backcover", html:`<div class="pg">
-      <div class="mark">KOALA ART LAB</div>
+      <div class="mark">KOREA ART LAB</div>
       <div class="rule"></div>
       <div class="tag">K-Art의 글로벌 대중화,<br>KOALA가 만들어갑니다.</div>
       <div class="co">HERON KOALA ART</div></div>`};
